@@ -1,5 +1,7 @@
 ## API
 - `std::string fizz::t::getTime(int types)`
+- `time_t fizz::t::getTimestamp()`
+- `void fizz::t::_sleep(unsigned int second)`
 
 types:
 
@@ -35,8 +37,9 @@ types:
 
 int main(int argc, char const *argv[])
 {
-	std::string t = fizz::t::getTime(0);
-	std::cout << t << std::endl;
+	fizz::t::_sleep(2);
+	std::cout<<fizz::t::getTimestamp()<<std::endl; //1591844413
+	std::cout << fizz::t::getTime(2) << std::endl; //20200611
 	return 0;
 }
 ```
